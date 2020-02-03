@@ -1,11 +1,11 @@
 For each entry of each astropy table of any .ecsv file, the corresponding instrument is reported following this list of short names:
 
 {| class="wikitable"
-! Shortname !! Instrument !! Link !! Comments
+! Shortname !! Photons !! Instrument !! Link !! Comments
 |-
-| MAGIC || MAGIC Imaging Cherenkov || www.magic.mpp.mpg.de ||  
+| MAGIC || TeV ||  MAGIC Imaging Cherenkov || www.magic.mpp.mpg.de ||  
 |-
-| ||  ||  
+| XRT-BAT || 15-500 keV || BAT instrument onboard Swift || https://swift.gsfc.nasa.gov/about_swift/bat_desc.html ||  
 |-
-| ||  ||  
+| ||  ||  || ||
 |}
