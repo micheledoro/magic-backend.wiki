@@ -3,9 +3,21 @@ For each entry of each astropy table of any .ecsv file, the corresponding instru
 {| class="wikitable"
 ! Shortname !! Photons !! Instrument !! Link !! Comments
 |-
-| MAGIC || TeV ||  MAGIC Imaging Cherenkov || www.magic.mpp.mpg.de ||  
+| MAGIC || TeV ||  MAGIC Imaging Cherenkov Telescopes|| www.magic.mpp.mpg.de ||  
 |-
-| XRT-BAT || 15-500 keV || BAT instrument onboard Swift || https://swift.gsfc.nasa.gov/about_swift/bat_desc.html ||  
+| H.E.S.S. || TeV ||  H.E.S.S. Imaging Cherenkov Telescopes||  ||  
+|-
+| Swift-BAT || 15-500 keV || BAT instrument onboard Swift || https://swift.gsfc.nasa.gov/about_swift/bat_desc.html ||  
+|-
+| Swift-XRT || 0.1-10 keV || XRT instrument onboard Swift ||  ||  
+|-
+| Swift-UVOT ||  || UVOT instrument onboard Swift ||  ||  
+|-
+| NuSTAR ||  || Nustar satellite ||  ||  
+|-
+| Fermi-LAT ||  || LAT instrument onboard Swift ||  ||  
+|-
+| Fermi-GBM ||  || GBM instrument onboard Swift ||  ||  
 |-
 | ||  ||  || ||
 |}
